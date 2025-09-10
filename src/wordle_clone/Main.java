@@ -1,3 +1,10 @@
+/*
+ *  Developer: Matthew Ondracek
+ *  Date: 9/10/2025
+ * 
+ *  Program: Wordle Clone
+ */
+
 package wordle_clone;
 
 import java.util.Scanner;
